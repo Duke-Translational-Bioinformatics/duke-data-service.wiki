@@ -1,1 +1,1 @@
-Welcome to the duke-data-service wiki!
+See the navigation menu to the right for links to specific pages
