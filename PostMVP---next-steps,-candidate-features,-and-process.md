@@ -4,6 +4,8 @@
 
 # Next steps: 
 1. Prioritization of candidate features (Erich)
+done: {4:Hash; 3:Provenance; 6:API Key Provisioning; 1:Tagging; 5:Event Stream, 2:Properties} 
+
 2. Simple use case narratives for top 1 or 2 features (Jon, Matt, Erich, Donald, Darrin, Darin, Casey)
 3. Estimates on time, scope, complexity to implement (RAD & Casey)
 4. Model out API (Matt)
