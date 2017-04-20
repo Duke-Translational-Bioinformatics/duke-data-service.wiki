@@ -8,4 +8,4 @@ Version 2.2 (3/1/17)
 * Registration of a new user
 
 **Portal**  
-Version 
+Version Alpha 3
