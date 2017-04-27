@@ -1,6 +1,6 @@
 **Projects, Folders, and Files**
 
-DukeDS organizes data into projects which can contain multiple folders and files. Projects are the highest hierarchical point in DukeDS. All data in DukeDS must be contained in a project.
+DukeDS organizes data into projects that can contain multiple folders and files. Projects are the highest hierarchical point in DukeDS. All data in DukeDS must be contained in a project.
 
 A data file is the heart of DukeDS. Files uploaded to DukeDS are automatically given a unique file ID and a hash (a digital fingerprint, which ensures file integrity). File versions can also be created which allow a project to maintain data integrity.
 
