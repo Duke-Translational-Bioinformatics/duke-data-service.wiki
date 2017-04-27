@@ -7,12 +7,10 @@ A data file is the heart of DukeDS. Files uploaded to DukeDS are automatically g
 **Data Provenance**
 
 "Provenance is information about entities, activities, and people involved in producing a piece of data or thing, which can be used to form assessments about its quality, reliability or trustworthiness." (https://www.w3.org/TR/prov-overview/)
- 
-DukeDS allows researchers to attach provenance to their files, to create...
 
-**Project Administration**
+**Administration**
 
-Upon the creation of a project, the project creator is assigned the role of Project Admin. This role allows the user to add other users to the project and manage their roles. A project admin also has the ability to transfer ownership of a project to another user (cannot be done through the user interface, only done programmatically).
+The person who Adds a project is assigned the Project Admin role. The Project Admin can add project members and manage their roles. A project admin also has the ability to transfer ownership of a project to another user (cannot be done through the user interface, only done programmatically).
 
 
 **Tagging**
