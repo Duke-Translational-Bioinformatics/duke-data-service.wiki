@@ -1,10 +1,10 @@
 
 
 
-**API**  
+API  
 https://api.dataservice.duke.edu/apidocs
 
-**Portal**  
+Portal    
 https://dataservice.duke.edu 
 
 **Release Highlights**
