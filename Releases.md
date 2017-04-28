@@ -12,7 +12,7 @@ Version 1.1 (2/15/17)
 Version 2.2 (3/1/17)    
 * Registration of a new user - Any person in the Duke institutional directory can be added as a member of a project. 
 
-**Portal**
-ttps://dataservice.duke.edu 
+**Portal**  
+https://dataservice.duke.edu 
 
 Version Alpha 3
