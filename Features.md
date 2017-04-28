@@ -1,4 +1,7 @@
-**Portal**  
+API  
+https://api.dataservice.duke.edu/apidocs
+
+Portal  
 https://dataservice.duke.edu 
 
 **Projects, Folders, and Files**
