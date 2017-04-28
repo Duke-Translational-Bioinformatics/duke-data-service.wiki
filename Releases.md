@@ -1,8 +1,10 @@
 
 
 
-**API Highlights**  
+**API**  
 https://api.dataservice.duke.edu/apidocs
+
+Release Highlights
 
 Version 1.1 (2/15/17)  
 
@@ -11,7 +13,9 @@ Version 1.1 (2/15/17)
 Version 2.2 (3/1/17)    
 * Registration of a new user - Any person in the Duke institutional directory can be added as a member of a project. 
 
-**Portal Highlights**  
+**Portal**  
 https://dataservice.duke.edu 
+
+Release Highlights
 
 Version Alpha 3
