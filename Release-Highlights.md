@@ -1,14 +1,3 @@
-
-
-
-API  
-https://api.dataservice.duke.edu/apidocs
-
-Portal    
-https://dataservice.duke.edu 
-
-**Release Highlights**
-
 API Version 1.1 (2/15/17)  
 * Transfer ownership of a project - A transfer can be initiated and accepted, to change the permissions of a project. All existing permissions for the project are removed, project_viewer is granted to the transfer initiator, and project_admin is granted to the list of recipients.
 
