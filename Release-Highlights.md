@@ -4,4 +4,5 @@ Project Transfer API (2/15/17, Version 1.1.2)
 New User Registration API (3/21/17, Version 1.2.8) and Portal (4/5/17, Version 1.2)    
 * Any person present in the Duke authentication service can be added as a member of a project. 
 
-Queuing Service
+Queuing Service (5/31/17 Projected)
+* 
