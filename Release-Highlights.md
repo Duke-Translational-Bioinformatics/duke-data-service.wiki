@@ -5,7 +5,7 @@ New User Registration API (3/21/17, Version 1.2.8) and Portal (4/5/17, Version 1
 * Any person present in the Duke authentication service can be added as a member of a project. 
 
 Enhance User Experience Portal (5/12/17)     
-* Enhance look and feel of DukeDS portal
+* Enhance look and feel
 
 Queuing Service (6/30/17 Projected)
 * 
