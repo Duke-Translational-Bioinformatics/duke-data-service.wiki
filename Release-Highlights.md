@@ -7,5 +7,5 @@ New User Registration API (3/21/17, Version 1.2.8) and Portal (4/5/17, Version 1
 Enhance User Experience Portal (5/12/17)     
 * Enhance look and feel, file upload
 
-Queuing Service (6/30/17 Projected)
+Queuing Service (6/30/17 Projected)  
 * 
